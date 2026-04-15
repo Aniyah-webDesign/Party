@@ -1,0 +1,157 @@
+.Container{
+    background-color: rgba(255, 0, 182, 0.21); 
+    width: 1000px;
+    height: 600px;
+    margin: auto;
+    position: relative;
+    top: 50px;
+}
+
+.two{
+ position: relative;
+font-size: 67px;
+    right: -33px;
+     color: aliceblue;
+
+
+    
+}
+
+.day{
+    position: absolute;
+    font-size:67px;
+    top: 135px;
+    left: 671px;
+    rotate: 270deg;
+     color: rgba(248, 27, 193, 0.7);
+     
+}
+
+.box{
+   background-color: rgba(30, 133, 215, 0.66); 
+    width: 900px;
+    height: 430px;
+    margin:auto;
+    position:relative;
+    top: -128px; 
+      
+}
+
+.dress{
+    font-size: 20px;
+    margin: auto;
+    position: relative;
+    top: 60px;
+    left: 130px;
+     color: aliceblue;
+    
+}
+
+.date{
+    font-size: 20px;
+    margin: auto;
+    position: relative;
+    top: 64px;
+    left: 300px;
+     color: aliceblue;
+    
+}
+
+.place{
+     font-size: 20px;
+    margin: auto;
+    position: relative;
+    top: 60px;
+    left: 200px;
+     color: aliceblue;
+    
+}
+
+.image {
+  margin: auto;
+    position: relative;
+    top: -435px;
+    left: 4px;
+    
+}
+
+.rsvp {
+    
+    background-color: rgba(30, 215, 83, 0.92); 
+    width: 127px;
+    height: 61px;
+    margin:auto;
+    position:relative;
+    top:-662px; 
+    font-size: 50px;
+}
+
+.confirm{
+       background-color: rgba(255, 0, 182, 0.21); 
+    width: 1000px;
+    height: 600px;
+    margin: auto;
+    position: relative;
+    top: 50px;
+    
+}
+
+.yes{
+    background-color: rgba(30, 133, 215, 0.66); 
+    width: 900px;
+    height: 430px;
+    margin:auto;
+    position:relative;
+    top: -493px; 
+}
+
+
+
+.woo{
+    
+     font-size: 50px;
+    margin: auto;
+    position: relative;
+    top: 60px;
+    left: 293px;
+     color: aliceblue;
+}
+
+.go{
+    font-size: 50px;
+    margin: auto;
+    position: relative;
+    top: -11px;
+    left: 44px;
+     color: aliceblue;
+    
+}
+
+.lo{
+    font-size: 20px;
+    margin: auto;
+    position: relative;
+    top: -97px;
+    left: 160px;
+     color: aliceblue;  
+    
+}
+
+.ps{
+   font-size: 20px;
+    margin: auto;
+    position: relative;
+    top: -39px;
+    left: 5px;
+     color: rgba(253, 14, 46, 0.84);    
+}
+
+.twotwo{
+     font-size: 30px;
+  margin: auto;
+    position: relative;
+    top: -124px;
+    left: 253px;
+     color: aliceblue;  
+    
+}
